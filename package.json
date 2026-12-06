@@ -1,0 +1,21 @@
+{
+  "name": "exact-json",
+  "version": "1.0.0",
+  "description": "Parse JSON without losing numeric literals.",
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "exports": {
+    ".": {
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "files": ["index.cjs", "index.mjs", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test.js",
+    "bench": "node bench.js"
+  },
+  "keywords": ["json", "parse", "bignum", "bigint", "precision", "lossless"],
+  "license": "MIT",
+  "engines": { "node": ">=16" }
+}
